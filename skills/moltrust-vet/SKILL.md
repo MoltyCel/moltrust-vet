@@ -1,6 +1,6 @@
 ---
 name: moltrust-vet
-version: 1.0.0
+version: 1.0.2
 description: "Skill audit and security vetting before you install. Ten versioned, CWE-mapped checks scan a SKILL.md or MCP server for prompt injection, supply chain risk, secrets and unsafe network calls, and anyone can verify the verdict by recomputing it."
 license: MIT-0
 author: did:moltrust:157224190be24072
@@ -151,4 +151,4 @@ GET https://api.moltrust.ch/guard/skill/verify/<skillHash>
 
 ## License
 
-Apache-2.0. See LICENSE in the repository.
+MIT-0. See LICENSE in the repository.
